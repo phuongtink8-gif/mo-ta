@@ -1,0 +1,10 @@
+{
+  "name": "Remix vanhoa-duonghoa",
+  "description": "Cổng thông tin quảng bá du lịch xã Đường Hoa - Tỉnh Quảng Ninh. Khám phá đồi chè xanh mướt, lễ hội Trà, lễ hội Khỏi Kêm, lễ hội Đình Tó, bản đồ số du lịch, đặt tour chế biến trà thủ công và chia sẻ hình ảnh trực tuyến.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

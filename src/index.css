@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .font-display {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+}
+
+/* Custom scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #064e3b10;
+}
+::-webkit-scrollbar-thumb {
+  background: #05966960;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #05966990;
+}
+
+/* Leaflet map custom icon fix */
+.leaflet-container {
+  font-family: inherit;
+  z-index: 10;
+  border-radius: 0.75rem;
+}
+
+@keyframes pulse-subtle {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.85; transform: scale(1.03); }
+}
+
+.animate-pulse-subtle {
+  animation: pulse-subtle 3s infinite ease-in-out;
+}
